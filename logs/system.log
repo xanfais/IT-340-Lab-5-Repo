@@ -62,3 +62,435 @@ tmpfs           5.0M  8.0K  5.0M   1% /run/lock
 tmpfs           387M  168K  387M   1% /run/user/1000
 /dev/sr0         96M   96M     0 100% /media/xrf/CDROM
 
+===== Sat Nov  8 10:34:01 PM EST 2025 =====
+--- Uptime ---
+ 22:34:01 up  2:18,  1 user,  load average: 0.03, 0.11, 0.07
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       401Mi        32Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  168K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:42:00 PM EST 2025 =====
+--- Uptime ---
+ 22:42:00 up  2:26,  1 user,  load average: 2.00, 1.50, 0.75
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       383Mi        32Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  168K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:42:01 PM EST 2025 =====
+--- Uptime ---
+ 22:42:01 up  2:26,  1 user,  load average: 1.84, 1.48, 0.75
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       383Mi        32Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  168K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:43:01 PM EST 2025 =====
+--- Uptime ---
+ 22:43:01 up  2:27,  1 user,  load average: 0.67, 1.20, 0.70
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       395Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:44:01 PM EST 2025 =====
+--- Uptime ---
+ 22:44:01 up  2:28,  1 user,  load average: 0.25, 0.98, 0.65
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       397Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:45:01 PM EST 2025 =====
+--- Uptime ---
+ 22:45:01 up  2:29,  1 user,  load average: 0.09, 0.80, 0.61
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:46:01 PM EST 2025 =====
+--- Uptime ---
+ 22:46:01 up  2:30,  1 user,  load average: 0.03, 0.65, 0.57
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:47:01 PM EST 2025 =====
+--- Uptime ---
+ 22:47:01 up  2:31,  1 user,  load average: 0.01, 0.53, 0.53
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:48:01 PM EST 2025 =====
+--- Uptime ---
+ 22:48:01 up  2:32,  1 user,  load average: 0.04, 0.45, 0.50
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       410Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:49:01 PM EST 2025 =====
+--- Uptime ---
+ 22:49:01 up  2:33,  1 user,  load average: 0.01, 0.36, 0.47
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       410Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:50:01 PM EST 2025 =====
+--- Uptime ---
+ 22:50:01 up  2:34,  1 user,  load average: 0.00, 0.29, 0.43
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       412Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:51:01 PM EST 2025 =====
+--- Uptime ---
+ 22:51:01 up  2:35,  1 user,  load average: 0.00, 0.24, 0.40
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:52:01 PM EST 2025 =====
+--- Uptime ---
+ 22:52:01 up  2:36,  1 user,  load average: 0.00, 0.19, 0.38
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:53:01 PM EST 2025 =====
+--- Uptime ---
+ 22:53:01 up  2:37,  1 user,  load average: 0.10, 0.18, 0.36
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       412Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:54:01 PM EST 2025 =====
+--- Uptime ---
+ 22:54:01 up  2:38,  1 user,  load average: 0.03, 0.15, 0.34
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       412Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:55:01 PM EST 2025 =====
+--- Uptime ---
+ 22:55:01 up  2:39,  1 user,  load average: 0.05, 0.13, 0.32
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       410Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:56:01 PM EST 2025 =====
+--- Uptime ---
+ 22:56:01 up  2:40,  1 user,  load average: 0.02, 0.11, 0.29
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       410Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:57:01 PM EST 2025 =====
+--- Uptime ---
+ 22:57:01 up  2:41,  1 user,  load average: 0.07, 0.10, 0.28
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       410Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:58:01 PM EST 2025 =====
+--- Uptime ---
+ 22:58:01 up  2:42,  1 user,  load average: 0.21, 0.13, 0.27
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       412Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 10:59:01 PM EST 2025 =====
+--- Uptime ---
+ 22:59:01 up  2:43,  1 user,  load average: 0.07, 0.10, 0.26
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       412Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 11:00:02 PM EST 2025 =====
+--- Uptime ---
+ 23:00:02 up  2:44,  1 user,  load average: 0.02, 0.08, 0.24
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 11:01:01 PM EST 2025 =====
+--- Uptime ---
+ 23:01:01 up  2:45,  1 user,  load average: 0.04, 0.08, 0.23
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 11:02:01 PM EST 2025 =====
+--- Uptime ---
+ 23:02:01 up  2:46,  1 user,  load average: 0.01, 0.06, 0.21
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       411Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 11:03:01 PM EST 2025 =====
+--- Uptime ---
+ 23:03:01 up  2:47,  1 user,  load average: 0.59, 0.18, 0.24
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       394Mi        29Mi       2.2Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  172K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 11:04:01 PM EST 2025 =====
+--- Uptime ---
+ 23:04:01 up  2:48,  1 user,  load average: 0.55, 0.28, 0.27
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.6Gi       298Mi        38Mi       2.2Gi       2.2Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.3G  9.3G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  176K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 11:05:01 PM EST 2025 =====
+--- Uptime ---
+ 23:05:01 up  2:49,  1 user,  load average: 0.20, 0.23, 0.25
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       429Mi        32Mi       2.1Gi       2.3Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.4G  9.2G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  176K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
+===== Sat Nov  8 11:06:01 PM EST 2025 =====
+--- Uptime ---
+ 23:06:01 up  2:50,  1 user,  load average: 0.07, 0.18, 0.24
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.5Gi       379Mi        32Mi       2.2Gi       2.2Gi
+Swap:          3.6Gi          0B       3.6Gi
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  2.2M  385M   1% /run
+/dev/sda2        20G  9.4G  9.2G  51% /
+tmpfs           1.9G     0  1.9G   0% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           387M  164K  387M   1% /run/user/1000
+/dev/sr0         96M   96M     0 100% /media/xrf/CDROM
+
